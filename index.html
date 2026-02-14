@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Valentine's Day</title>
+    <link rel="icon" href="assets/img/favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Charm:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- HEADER -->
+<header>
+    <h3>Happy Valentine's Day</h3>
+</header>
+<main>
+<!-- HOME SCREEN -->
+<section id="home" class="screen active">
+
+    <h1>Happy Valentine's Day<br>My Love &hearts;</h1>
+    <div class="petals">
+        <span>❀</span>
+        <span>❁</span>
+        <span>✿</span>
+        <span>❀</span>
+        <span>❁</span>
+        <span>❀</span>
+        <span>❁</span>
+        <span>✿</span>
+        <span>❀</span>
+        <span>❁</span>
+    </div>
+
+    <button onclick="showScreen('menu')">Click to Enter</button>
+
+</section>
+
+<!-- MENU SCREEN -->
+    <section id="menu" class="screen">
+        <button class="back-btn" onclick="showScreen('home')">Back</button>
+
+        <h2>Click to View</h2>
+
+        <div class="menu-grid">
+            <div class="menu-item" onclick="showScreen('gallery')">
+                <div class="icon-box">
+                    <img src="assets/img/heart.jpg" alt="heart icon">
+                </div>
+                <p>~Gallery~</p>
+            </div>
+
+            <div class="menu-item" onclick="showScreen('letter')">
+                <div class="icon-box">
+                    <img src="assets/img/letter.jpg" alt="letter icon">
+                </div>
+                <p>~Letter~</p>
+            </div>
+
+            <div class="menu-item" onclick="showScreen('playlist')">
+                <div class="icon-box">
+                    <img src="assets/img/music.jpg" alt="music icon">
+                </div>
+                <p>~Playlist~</p>
+            </div>
+        </div>
+    </section>
+
+<!-- LETTER SCREEN -->
+<section id="letter" class="screen">
+    <h2>&hearts; A Letter For You &hearts;</h2>
+    <div class="letter-box">
+        <p><strong>Happy Valentine's Day My Love!</strong></p>
+    <br>
+    <p>I know this is our first Valentine's Day together and we happen to also be doing long distance.
+        I just wanted to let you know that I love you so much and I am so grateful that you stuck by my side even if I do annoy you sometimes.
+        I know that I said that I have high expectations and that may have pressured you to do more than you can but in reality
+        I enjoy just being in your presence such as being on call with you, playing games and even watching the Warriors game lmao.
+        Speaking of games, I will try my best to get better at Counter Strike 2 because I actually like playing that game and being a part of
+        the team with your friends are also a bonus.
+        Anyways, I hope we get to celebrate many more Valentine's Days in the future!
+    </p>
+    <br>
+    <p>Love, Xiujia &hearts;&hearts;&hearts;</p>
+    </div>
+    <button class="back-btn" onClick="showScreen('menu')">Back</button>
+</section>
+
+<!-- PLAYLIST SCREEN -->
+<section id="playlist" class="screen">
+    <div class="playlist-box">
+    <h2>&hearts; Songs That Remind Me Of You &hearts;</h2>
+        <iframe data-testid="embed-iframe"
+                style="border-radius:12px"
+                src="https://open.spotify.com/embed/playlist/6ngsZO4IdtLan2epKtU3ZU?utm_source=generator"
+                width="100%"
+                height="352" frameBorder="0"
+                allowfullscreen=""
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                loading="lazy">
+
+        </iframe>
+    </div>
+    <button class="back-btn" onClick="showScreen('menu')">Back</button>
+</section>
+
+<!-- GALLERY SCREEN -->
+<section id="gallery" class="screen">
+    <div class="gallery-box">
+    <h2>&hearts; Fav Pics Of You &hearts;</h2>
+        <img src="assets/img/collage.png" alt="Collage of Bruno">
+
+    </div>
+    <button class="back-btn" onClick="showScreen('menu')">Back</button>
+</section>
+</main>
+<!-- FOOTER -->
+<footer>
+    <p>Made with love ♡</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
